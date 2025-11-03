@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎤 Mes Présentations</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+    <header class="bg-blue-600 text-white py-6 text-center shadow-lg">
+        <h1 class="text-3xl font-bold">🎤 Mes Présentations</h1>
+        <p class="text-sm opacity-90">Upload, sauvegarde et visualise tes PowerPoints en ligne</p>
+    </header>
+
+    <main class="container mx-auto mt-10 px-4">
+        <div class="bg-white rounded-xl shadow-lg p-6 text-center max-w-2xl mx-auto">
+            <h2 class="text-xl font-semibold mb-4">Uploader une présentation (.pptx)</h2>
+            <input type="file" id="fileInput" accept=".pptx" class="mb-4 border p-2 rounded w-full">
+            <button id="uploadBtn" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Uploader</button>
+            <div id="status" class="mt-4 text-gray-700"></div>
+        </div>
+
+        <h3 class="text-2xl font-semibold mt-10 mb-3 text-center">📂 Présentations enregistrées</h3>
+        <ul id="fileList" class="space-y-4 max-w-3xl mx-auto"></ul>
+    </main>
+
+    <footer class="text-center text-sm text-gray-500 mt-10 mb-4">
+        Fait par Haroun Yahyaoui © 2025
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
